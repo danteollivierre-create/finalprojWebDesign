@@ -1,4 +1,16 @@
-<!DOCTYPE html>
+<?php
+
+session_start();
+
+if(!isset($_SESSION['username']))
+{
+    header("Location: login.php");
+    exit();
+}
+
+?>
+
+!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -13,7 +25,7 @@
         <a href="appointments.php">Appointments.php</a>
         <a href="contact.php">Contact.php</a>
     </nav>
-    
+
     <h1>Our Doctors</h1>
 
     <div>
