@@ -16,13 +16,13 @@
 
     <h1>Contact Us</h1>
 
-    <form action="">
+    <form onsubmit="return validateContactForm()" action="">
         <label for="">Name</label><br>
-        <input type="text">
+        <input type="text" id="contactName">
         <br><br>
 
         <label for="">Email</label><br>
-        <input type="text">
+        <input type="text" id="contactEmail">
         <br><br>
 
         <label for="">Type Message</label><br>

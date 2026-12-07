@@ -17,9 +17,9 @@
 
     <h1>Book An Appointment</h1>
 
-    <form action="">
+    <form onsubmit = "return validateAppointmentForm()" action="">
         <label for="">Patient Name</label>
-        <input type="text">
+        <input type="text" id ="patientName">
 
         <br><br>
 
