@@ -9,10 +9,10 @@
 <body>
     
     <nav>
-        <a href="">Home</a>
-        <a href="">Doctors.php</a>
-        <a href="">Appointments.php</a>
-        <a href="">Contact.php</a>
+        <a href="index.php">Home</a>
+        <a href="doctors.php">Doctors.php</a>
+        <a href="appointments.php">Appointments.php</a>
+        <a href="contact.php">Contact.php</a>
     </nav>
 
     <h1>Book An Appointment</h1>
