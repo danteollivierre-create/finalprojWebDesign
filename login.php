@@ -40,7 +40,7 @@ if(isset($_POST['login']))
     <h1> MediConnect</h1>
     <h2> Login </h2>
     
-    <form action="">
+    <form method="POST">
         <label for="">Username</label>
         <br>
         <input type="text" name="username">
