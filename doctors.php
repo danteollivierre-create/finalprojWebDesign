@@ -19,11 +19,13 @@
     <div>
         <h3>Dr. Sarah Smith</h3>
         <p>General Practitioner</p>
+        <button title="Book Appointment"></button>
     </div>
 
     <div>
         <h3>Dr. Michael Jones</h3>
-        <p> Pediatrician 
+        <p>Pediatrician</p>
+        <button title="Book Appointment"></button> 
     </div>
 
     <div>
