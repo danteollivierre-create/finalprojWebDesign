@@ -51,6 +51,11 @@ if(isset($_POST['login']))
         <br><br>
         <button type ="submit">Login</button>
     </form>
+<?php
+if(isset($error)){
+    echo"<p>$error</p>";
+}
+?>
 
 </body>
 </html>
