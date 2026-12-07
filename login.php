@@ -41,15 +41,17 @@ if(isset($_POST['login']))
     <h2> Login </h2>
     
     <form action="">
-        <label for="">username</label>
+        <label for="">Username</label>
         <br>
         <input type="text" name="username">
         <br><br>
-        <label for="">password</label>
+
+        <label for="">Password</label>
         <br>
         <input type="password" name ="password">
         <br><br>
-        <button type ="submit">Login</button>
+        
+        <button type ="submit" name ="login">Login</button>
     </form>
 <?php
 if(isset($error)){
