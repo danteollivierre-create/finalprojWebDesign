@@ -54,8 +54,8 @@ if(isset($_POST['book']))
         </select>
 
         <br><br>
-
-        <label type= "date" name="appointment_date" for="">Date</label>
+        <label for="">Date</label>
+        <input type= "date" name="appointment_date" for="">
         <br>
 
         <label for="">Reason for visit</label>
