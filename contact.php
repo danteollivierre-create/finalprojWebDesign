@@ -38,7 +38,7 @@ if(isset($_POST['send']))
 
     <h1>Contact Us</h1>
 
-    <form onsubmit="return validateContactForm()" method="POST">
+    <form method="POST" onsubmit="return validateContactForm()" >
         <label for="">Name</label><br>
         <input type="text" id="contactName" name="name">
         <br><br>
