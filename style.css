@@ -4,22 +4,34 @@
     box-sizing: border-box;
 }
 
+
+
 body{
     font-family: Arial,sans-serif;
     background-color:#e0e3e8;
     color: #333;
+    background-image:url(background\ image\ for\ clinic.webp);
+    background-repeat:no-repeat;
+    background-position:center;
+    background-attachment: fixed;
+    background-size:cover;
+    height: 100%;
+    min-height:100vh;
+
 }
+
 
 nav{
     background-color: cadetblue;
     padding: 15px;
-    text-align: center;
+    text-align:center;
+    box-shadow: 2px 3px 10px rgb(91, 91, 91);
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 15px;
+    margin: 15px 70px 15px 70px;
     font-weight:bold;
     text-transform:uppercase;
 }
@@ -35,9 +47,18 @@ h1{
     color: cadetblue;
 }
 
+#bookAp{
+    margin:80px 0 0 0;
+}
+
 h2{
     text-align: center;
     margin: 20px 0 0 0;
+}
+
+#h2Index{
+    text-transform: uppercase;
+    text-decoration: underline;
 }
 
 h3{
@@ -47,23 +68,75 @@ h3{
 p{
     text-align:center;
     margin: 10px 20px;
+    
+}
+
+#indexP{
+    background-color:cadetblue;
+    margin: 0px 300px 100px 300px;
+    box-shadow: 2px 3px 4px rgb(91, 91, 91);
 }
 
 ul{
     width: 50%;
-    margin: 20px auto;
+    margin: 15px auto;
+    text-align: center;
+}
+
+.ulDiv{
+    box-shadow: 2px 4px 4px rgb(91, 91, 91);
+}
+
+
+li{
+    text-decoration: none;
+    font-size:24px;
+    font-weight:bold;
+    list-style: none;
 }
 
 form{
     width: 60%;
     max-width: 500px;
-    background:white;
+    background:rgba(255,255,255,0.85);
     padding: 20px;
     border-radius: 10px;
-    box-shadow: 0px 3px 10px rgba( 0,0,0,0.2)
+    margin: 15px 0 0 0;
+    box-shadow: 0px 5px 10px rgba( 0,0,0,0.2);
 }
 
+button{
+    margin: 20px 0 0 0;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#appointmentButton:hover{
+    background-color: rgb(131, 212, 213);
+    transform: scale(1.03);
+    transition: 0.3s;
+}
+
+
+label{
+    margin: 20px 0 0 0;
+}
+
+input{
+    margin: 20px 0 0 0 ;
+}
+
+section{             
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
 input,select,textarea{
+    width: 100%;
     width:100px;
     padding: 10px;
     margin: 5px 0 0 0; 
@@ -81,12 +154,13 @@ button{
 /* Doctor's Cards*/
 
 div{
-    background: white;
-    width: 70%;
+    width: 50%;
     margin: 15px auto;
-    padding:15px;
+    padding:5px;
     border-radius: 10px;
     box-shadow: 0 3px 10px rgba(0,0,0 , 0.1);
+    display: flex;
+    justify-content: center;
 }
 
 div:hover{

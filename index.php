@@ -27,16 +27,34 @@ if(!isset($_SESSION['username']))
         <a href="contact.php">Contact.php</a>
     </nav>
 
-    <p>Book appointments online without having to
+    <p id="indexP">Book appointments online without having to
     wait in line or call the clinic.</p>
 
-    <h2>Our Services</h2>
+    <h2 id="h2Index">Our Services</h2>
 
-    <div>
+    <div class="ulDiv">
         <ul>
             <li>General Checkups</li>
+
+        </ul>
+    </div>
+    <div class="ulDiv">
+        <ul>
+
             <li>Pediatrics</li>
+    </div>
+        </ul>
+    <div class="ulDiv">
+        <ul>
+
             <li>Cardiology</li>
+
+        </ul>
+    </div>
+    <div class="ulDiv">
+
+        <ul>
+
             <li>Dental Care</li>
         </ul>
     </div>

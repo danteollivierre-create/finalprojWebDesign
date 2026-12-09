@@ -50,9 +50,11 @@ if(isset($_POST['book']))
         <a href="contact.php">Contact.php</a>
     </nav>
 
-    <h1>Book An Appointment</h1>
 
-    <form onsubmit = "return validateAppointmentForm()" method="POST">
+    <h1 id=bookAp>Book An Appointment</h1>
+
+<div id="apDiv">
+    <form id="appointmentForm onsubmit = "return validateAppointmentForm()" method="POST">
         <label for="">Patient Name</label>
         <input type="text" id ="patientName" name = "patient_name">
 
@@ -73,8 +75,9 @@ if(isset($_POST['book']))
         <label for="">Reason for visit</label>
         <textarea name="reason" id="textAreaVisit"></textarea>
 
-        <button type= "submit" name ="book">Book Appointment</button>
+        <button id="appointmentButton" type= "submit" name ="book">Book Appointment</button>
     </form>
+</div>
 
 </body>
 </html>
