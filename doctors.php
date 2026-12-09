@@ -28,19 +28,19 @@ if(!isset($_SESSION['username']))
 
     <h1>Our Doctors</h1>
 
-    <div>
+    <div class="doctor-card">
         <h3>Dr. Sarah Smith</h3>
         <p>General Practitioner</p>
         <button title="Book Appointment"></button>
     </div>
 
-    <div>
+    <div class="doctor-card">
         <h3>Dr. Michael Jones</h3>
         <p>Pediatrician</p>
         <button title="Book Appointment"></button> 
     </div>
 
-    <div>
+    <div class="doctor-card">
         <h3>Dr. Lisandra Williams</h3>
         <p>Cardiologist</p>
     </div>

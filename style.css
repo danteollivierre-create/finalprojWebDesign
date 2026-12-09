@@ -4,8 +4,6 @@
     box-sizing: border-box;
 }
 
-
-
 body{
     font-family: Arial,sans-serif;
     background-color:#e0e3e8;
@@ -36,7 +34,7 @@ nav a {
     text-transform:uppercase;
 }
 
-nav a hover{
+nav a :hover{
     cursor:pointer;
     color: rgb(223, 218, 188);
 }
@@ -84,7 +82,13 @@ ul{
 }
 
 .ulDiv{
-    box-shadow: 2px 4px 4px rgb(91, 91, 91);
+    margin:15px auto;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,.1);
+    background-color: white;
+    width:50%;
+    border: solid cadetblue 4px;
 }
 
 
@@ -137,7 +141,6 @@ section{
 
 input,select,textarea{
     width: 100%;
-    width:100px;
     padding: 10px;
     margin: 5px 0 0 0; 
 }
@@ -153,17 +156,16 @@ button{
 
 /* Doctor's Cards*/
 
-div{
-    width: 50%;
-    margin: 15px auto;
-    padding:5px;
-    border-radius: 10px;
-    box-shadow: 0 3px 10px rgba(0,0,0 , 0.1);
-    display: flex;
-    justify-content: center;
+.doctor-card{
+    width:50%;
+    margin:15px auto;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,.1);
+    background-color: white;
 }
 
-div:hover{
+.doctor-card:hover{
     transform:scale(1.05);
     transition: 0.4s
 }
