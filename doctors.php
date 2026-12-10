@@ -16,7 +16,7 @@ if(!isset($_SESSION['username']))
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Doctors</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css\style.css">
 </head>
 <body>
     <script src="script.js"></script>
@@ -31,7 +31,7 @@ if(!isset($_SESSION['username']))
 
     <div class="doctor-card">
         <h3>Dr. Sarah Smith</h3>
-        <img src="Dr.Sarah Smith.jpg" height="200px" width ="249px" alt="General Practicioner">
+        <img src="images\Dr.Sarah Smith.jpg" height="200px" width ="249px" alt="General Practicioner">
         <p><b>General Practitioner</b></p>
 
         <p class="doctor-card-info">Dr. Sarah Smith is an extremely experienced GP with a profound commitment to offering her services 
@@ -43,7 +43,7 @@ if(!isset($_SESSION['username']))
 
     <div class="doctor-card">
         <h3>Dr. Michael Jones</h3>
-        <img src="Dr.Michael Jones.jpg" height="200px" width ="249px" alt="Prediatrician">
+        <img src="images\Dr.Michael Jones.jpg" height="200px" width ="249px" alt="Prediatrician">
         <p><b>Pediatrician</b></p>
 
         <p class="doctor-card-info">Dr. Michael Jones is an experienced Pediatrician who focuses on the care and 
@@ -57,7 +57,7 @@ if(!isset($_SESSION['username']))
 
     <div class="doctor-card">
         <h3>Dr. Lisandra Williams</h3>
-        <img src="Dr.Lisandra Williams.jpg" height="200px" width ="249px" alt="Very good looking Cardiologist">
+        <img src="images\Dr.Lisandra Williams.jpg" height="200px" width ="249px" alt="Very good looking Cardiologist">
         <p><b>Cardiologist</b></p>
 
         <p class="doctor-card-info">Dr. Lisandra Williams is an experienced Cardiologist who focuses on the diagnosis, treatment,

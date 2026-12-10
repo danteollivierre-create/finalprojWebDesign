@@ -33,7 +33,7 @@ if(isset($_POST['login']))
 <html>
 <head>
     <title>login - MediConnect </title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css\style.css">
 </head>
 
 
