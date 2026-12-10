@@ -41,11 +41,12 @@ if(isset($_POST['send']))
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <script src="script.js"></script>
     <nav>
         <a href="index.php">Home</a>
-        <a href="doctors.php">Doctors.php</a>
-        <a href="appointments.php">Appointments.php</a>
-        <a href="contact.php">Contact.php</a>
+        <a href="doctors.php">Doctors</a>
+        <a href="appointments.php">Appointments</a>
+        <a href="contact.php">Contact</a>
     </nav>
 
     <h1>Contact Us</h1>
